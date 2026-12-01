@@ -4,13 +4,13 @@
 
 # One Pack, One Seriously Upgraded Bowl
 
-A Python program (standard library only) that writes one complete upgraded
-instant-noodle recipe for a single pack to `/output/entry.txt`.
+A small Python program (standard library only) that writes a complete
+upgraded instant-noodle recipe for one single pack to `/output/entry.txt`.
 
-The recipe upgrades one pack with a miso-peanut butter broth boost, exact
-amounts for protein, vegetables, egg and toppings, timed cooking steps with
-heat levels, two variation ideas and three tips for a rich, balanced bowl
-that stays firm, not soggy. Output is 978 UTF-8 characters, deterministic.
+The bowl is a miso-peanut upgrade: a broth boost with exact amounts,
+protein, vegetables, egg and toppings, timed steps with heat levels,
+two variations and three tips for a rich, balanced bowl that stays
+firm instead of soggy. The output is deterministic.
 
 ## Run
 
@@ -18,4 +18,4 @@ that stays firm, not soggy. Output is 978 UTF-8 characters, deterministic.
 python3 main.py
 ```
 
-Writes `/output/entry.txt`.
+It writes `/output/entry.txt`.
